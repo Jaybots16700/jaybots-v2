@@ -17,8 +17,8 @@ const actions = [
   {
     title: 'Team Guide',
     description: 'Schedule, pits, parking, and day-of info.',
-    href: 'Coming Soon',
-    cta: 'Coming Soon',
+    href: 'https://docs.google.com/document/d/1vrGvh6Hh44RVKTWtOQodBSKAQmmINsnChOXaaqYrYOo/edit?',
+    cta: 'Team Guide',
     external: false,
   },
   {
@@ -160,7 +160,7 @@ export default function Tournaments() {
                           Opening Ceremonies
                         </dt>
                         <dd className="text-gray-300">
-                          Dec 5 · 7:15 AM
+                          Dec 5 · 10:00 AM
                         </dd>
                       </div>
                       <div className="flex flex-col gap-1 rounded-2xl bg-white/5 p-4 ring-1 ring-white/10 sm:flex-row sm:items-baseline sm:justify-between">
@@ -188,7 +188,7 @@ export default function Tournaments() {
                         Hopewell Junction, NY 12533
                       </p>
                       <p className="mt-4 rounded-xl bg-amber-500/15 px-3 py-2 text-sm font-semibold text-amber-300 ring-1 ring-amber-400/30">
-                        Enter through the cafeteria
+                        Enter through the gymnasium entrance
                       </p>
                     </div>
                   </div>

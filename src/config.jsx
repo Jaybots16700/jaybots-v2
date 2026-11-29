@@ -1444,6 +1444,13 @@ export const members = [
     image: 'https://cdn.jaybots.org/team/amodio/amodioFULL.jpeg',
   },
   {
+    name: 'Mrs. Humphreys',
+    title: 'Mentor & Coach',
+    committees: ['Advisors'],
+    bio: '',
+    image: 'https://cdn.jaybots.org/team/amodio/amodioFULL.jpeg',
+  },
+  {
     name: 'Raghav',
     title: 'Webmaster',
     committees: ['Code', 'Officers'],
