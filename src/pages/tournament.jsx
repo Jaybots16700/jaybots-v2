@@ -17,7 +17,7 @@ const actions = [
   {
     title: 'Team Guide',
     description: 'Schedule, pits, parking, and day-of info.',
-    href: 'https://docs.google.com/document/d/1vrGvh6Hh44RVKTWtOQodBSKAQmmINsnChOXaaqYrYOo/edit?',
+    href: 'https://docs.google.com/document/d/1vrGvh6Hh44RVKTWt0QodBSkAQmmINsnCh0XaaqYrYOo/edit?tab=t.0#heading=h.9ns5p8n0sxvs',
     cta: 'Team Guide',
     external: false,
   },
@@ -95,7 +95,7 @@ const faqs = [
     question: 'Where is the team guide?',
     answer:
       'The team guide has the tournament schedule, match times, pit assignments, venue layout, parking, safety protocols, inspection procedures, and day-of reminders.',
-    href: '/teamguide',
+    href: 'https://docs.google.com/document/d/1vrGvh6Hh44RVKTWt0QodBSkAQmmINsnCh0XaaqYrYOo/edit?tab=t.0#heading=h.9ns5p8n0sxvs',
     external: false,
     cta: (
       <>
