@@ -1520,16 +1520,16 @@ export const workshops = [
     name: 'Manufacturing Workshop',
     registrationOpen: true,
     image:'',
-    date: '12/12',
+    date: 'Resecheduled',
     ages: 'Grades 6-12',
-    time: '10am-2pm',
+    time: 'TBD',
     location:
       'John Jay Highschool 2012 NY-52, Hopewell Junction, NY 12533',
     cost: '$30',
     description:
       'For Grades 6-12, Learn to design 3D models using Onshape and explore both 3D printing and laser cutting! We will be showcasing the Bambu Lab H2D, demonstrating how one machine can do both, while introducing students to different printers, materials, and manufacturing techniques.',
     registrationUrl:
-      'https://forms.gle/6ZGqchWXeNvsEQDt6',
+      '',
   },
   {
     name: 'Cub Scout STEM Workshop',
