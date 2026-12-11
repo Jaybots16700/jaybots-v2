@@ -39,7 +39,7 @@ const links = [
   ['Join', '/interest', faBullhorn],
   ['Outreach', '/outreach', faComments],
   ['Awards', '/awards', faAward],
-  ['Tournament', '/tournament', faFlagCheckered],
+  //['Tournament', '/tournament', faFlagCheckered],
   ['Highlights', '/highlights', faTrophy],
   ['Donate', '/donate', faCircleDollarToSlot],
   ['Media', '/media', faPhotoFilm],
