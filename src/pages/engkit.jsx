@@ -52,7 +52,7 @@ export default function Engkit() {
                   </p>
 
                   <p className="text-2xl font-bold text-white">
-                    $15
+                    $16
                   </p>
                 </div>
 
