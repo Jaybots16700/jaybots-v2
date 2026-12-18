@@ -89,8 +89,10 @@ export function NavLinks({ current }) {
       m.title === 'Vice President' ||
       m.title === 'Media Manager' ||
       m.title === 'Outreach Manager' ||
+      m.title === 'Webmaster' ||
       m.name === 'Anika' ||
-      m.name === 'Anthony'
+      m.name === 'Anthony' ||
+      m.name === 'Raghav'
   )
 
   const handlePasswordSubmit = (e) => {
