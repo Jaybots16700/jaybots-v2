@@ -1517,19 +1517,19 @@ export const fundraisingSplash = {
 
 export const workshops = [
     {
-    name: 'Manufacturing Workshop',
+    name: 'Animation Workshop',
     registrationOpen: true,
     image:'',
-    date: 'Resecheduled',
+    date: 'Jan 17, 2027',
     ages: 'Grades 6-12',
-    time: 'TBD',
+    time: '3:20-4:00pm',
     location:
       'John Jay Highschool 2012 NY-52, Hopewell Junction, NY 12533',
-    cost: '$30',
+    cost: '$15',
     description:
-      'For Grades 6-12, Learn to design 3D models using Onshape and explore both 3D printing and laser cutting! We will be showcasing the Bambu Lab H2D, demonstrating how one machine can do both, while introducing students to different printers, materials, and manufacturing techniques.',
+      'Ages 10+, 15$ Learn the basics of 2D animation and capcut',
     registrationUrl:
-      '',
+      'https://forms.gle/XFsUfVetK5gmWYnp9',
   },
   {
     name: 'Cub Scout STEM Workshop',
@@ -1547,18 +1547,18 @@ export const workshops = [
       '',
   },
   {
-    name: 'Animation Workshop',
+    name: 'Manufacturing Workshop',
     registrationOpen: true,
     image:'',
-    date: '12/18',
-    time: '2:30pm-4:00pm',
+    date: 'March 6th 2027',
+    time: '10 am-2 pm',
     location:
       'John Jay Highschool 2012 NY-52, Hopewell Junction, NY 12533',
     cost: '',
     description:
-      ' Ages 10+, 15$ Learn the basics of 2D animation and capcut',
+      ' For Grades 6-12, Learn to design 3D models using Onshape and explore both 3D printing and laser cutting! We will be showcasing the Bambu Lab H2D, demonstrating how one machine can do both, while introducing students to different printers, materials, and manufacturing techniques.',
     registrationUrl:
-      'https://docs.google.com/forms/d/e/1FAIpQLScgWWkHqdv-x2cVPu6QfK-guAnS1ALi5VI1YfXLYuqfPeiOjw/viewform',
+      'https://forms.gle/drzePESLxDFLdTQH8',
   },
  
   {

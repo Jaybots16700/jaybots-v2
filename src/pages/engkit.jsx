@@ -33,9 +33,9 @@ export default function Engkit() {
 
               {/* Image on the left */}
               <img
-                src="https://res.cloudinary.com/jaybots/image/upload/v1795634947/Screenshot_2026-11-25_at_14.29.03_vvlr9r.png"
+                src="https://res.cloudinary.com/jaybots/image/upload/v1797627886/IMG_3493_mpvory.jpg"
                 alt="JayLabs Engineering Kit"
-                className="mt-0 w-full max-w-xl rounded-xl border-8 border-gray-900 object-contain"
+                className="mt-0 w-slim max-w-xl rounded-xl border-20 border-white-900 object-contain"
               />
 
               {/* Product information on the right */}

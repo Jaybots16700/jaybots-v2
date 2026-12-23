@@ -92,7 +92,8 @@ export function NavLinks({ current }) {
       m.title === 'Webmaster' ||
       m.name === 'Anika' ||
       m.name === 'Anthony' ||
-      m.name === 'Raghav'
+      m.name === 'Raghav'  ||
+      m.name === 'Johhny'
   )
 
   const handlePasswordSubmit = (e) => {
